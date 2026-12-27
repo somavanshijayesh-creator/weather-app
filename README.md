@@ -1,7 +1,15 @@
-# Weather App
-A Python program that shows the temperature, humidity and wind speed of a city.
-Weather data by Open-Meteo (https://open-meteo.com).
+# WeatherNow — Weather Website
 
-## How to run
+A responsive weather dashboard built with Python, Streamlit, and the free Open-Meteo API.
+
+## Run locally
+
+```bash
 pip install -r requirements.txt
-python app.py
+streamlit run app.py
+```
+
+## Deploy
+
+Deploy this repository on [Streamlit Community Cloud](https://share.streamlit.io/).
+Choose the repository, branch, and `app.py` as the main file.
